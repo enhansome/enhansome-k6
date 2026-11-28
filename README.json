@@ -397,11 +397,11 @@
             "id": 133134007,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:26:37Z",
-            "open_issues": 5912,
+            "last_commit": "2026-11-27T23:13:22Z",
+            "open_issues": 5921,
             "owner": "OpenAPITools",
             "repo": "openapi-generator",
-            "stars": 26878,
+            "stars": 26879,
             "topics": [
               "api",
               "api-client",
@@ -712,7 +712,7 @@
                 "id": 359751045,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-14T00:02:03Z",
+                "last_commit": "2026-11-28T18:02:32Z",
                 "open_issues": 15,
                 "owner": "grafana",
                 "repo": "xk6-kubernetes",
@@ -1049,34 +1049,6 @@
             },
             {
               "node_type": "item",
-              "title": "xk6-playwright",
-              "description": "Browser automation and end-to-end web testing using Playwright.",
-              "children": [],
-              "repo_info": {
-                "archived": true,
-                "description": "k6 extension that adds support for browser automation and end-to-end web testing using playwright-go",
-                "homepage": null,
-                "id": 428379263,
-                "language": "Go",
-                "license": "Apache-2.0",
-                "last_commit": "2024-06-10T16:52:04Z",
-                "open_issues": 0,
-                "owner": "nicholasvuono",
-                "repo": "xk6-playwright",
-                "stars": 54,
-                "topics": [
-                  "browser-automation",
-                  "end-to-end-testing",
-                  "k6",
-                  "playwright",
-                  "xk6",
-                  "xk6-playwright"
-                ]
-              },
-              "first_seen": "2026-08-28T22:45:03.434Z"
-            },
-            {
-              "node_type": "item",
               "title": "xk6-prometheus",
               "description": "Prometheus HTTP exporter for k6.",
               "children": [],
@@ -1096,6 +1068,34 @@
                   "prometheus",
                   "prometheus-exporter",
                   "xk6"
+                ]
+              },
+              "first_seen": "2026-08-28T22:45:03.434Z"
+            },
+            {
+              "node_type": "item",
+              "title": "xk6-playwright",
+              "description": "Browser automation and end-to-end web testing using Playwright.",
+              "children": [],
+              "repo_info": {
+                "archived": true,
+                "description": "k6 extension that adds support for browser automation and end-to-end web testing using playwright-go",
+                "homepage": null,
+                "id": 428379263,
+                "language": "Go",
+                "license": "Apache-2.0",
+                "last_commit": "2024-06-10T16:52:04Z",
+                "open_issues": 0,
+                "owner": "nicholasvuono",
+                "repo": "xk6-playwright",
+                "stars": 53,
+                "topics": [
+                  "browser-automation",
+                  "end-to-end-testing",
+                  "k6",
+                  "playwright",
+                  "xk6",
+                  "xk6-playwright"
                 ]
               },
               "first_seen": "2026-08-28T22:45:03.434Z"
@@ -1287,7 +1287,7 @@
                 "id": 668324880,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T23:58:18Z",
+                "last_commit": "2026-11-27T23:59:22Z",
                 "open_issues": 2,
                 "owner": "oleiade",
                 "repo": "xk6-kv",
@@ -1415,7 +1415,7 @@
                 "id": 565231443,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T12:11:44Z",
+                "last_commit": "2026-11-28T05:48:29Z",
                 "open_issues": 3,
                 "owner": "leonyork",
                 "repo": "xk6-output-timestream",
@@ -1673,7 +1673,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:41:45.827Z",
+    "last_updated": "2026-11-28T20:37:54.497Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools, content and projects using k6",

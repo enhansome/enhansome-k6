@@ -133,7 +133,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 
 ## Tools
 
-* [k6 generator](https://github.com/OpenAPITools/openapi-generator) ⭐ 26,878 | 🐛 5,912 | 🌐 Java | 📅 2026-11-27 - Tool for converting Swagger/OpenAPI specifications to k6 test scripts.
+* [k6 generator](https://github.com/OpenAPITools/openapi-generator) ⭐ 26,879 | 🐛 5,921 | 🌐 Java | 📅 2026-11-27 - Tool for converting Swagger/OpenAPI specifications to k6 test scripts.
 * [k6-reporter](https://github.com/benc-uk/k6-reporter) ⭐ 557 | 🐛 5 | 🌐 EJS | 📅 2026-03-01 - Tool for converting k6 output to HTML reports.
 * [postman-to-k6](https://github.com/grafana/postman-to-k6) ⚠️ Archived - Tool for converting Postman collections to k6 test scripts.
 * [har-to-k6](https://github.com/grafana/har-to-k6) ⭐ 164 | 🐛 19 | 🌐 JavaScript | 📅 2026-11-24 - Tool for converting HAR recordings to k6 test scripts.
@@ -172,7 +172,7 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 * [xk6-sql](https://github.com/grafana/xk6-sql) ⭐ 192 | 🐛 21 | 🌐 Go | 📅 2026-11-14 - Load-test SQL Servers (PostgreSQL, MySQL and SQLite3 for now).
 * [xk6-disruptor](https://github.com/grafana/xk6-disruptor) ⚠️ Archived - Inject faults to test 💣.
 * [xk6-output-influxdb](https://github.com/grafana/xk6-output-influxdb) ⚠️ Archived - Export results to InfluxDB v2.
-* [xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) ⭐ 82 | 🐛 15 | 🌐 Go | 📅 2026-11-14 - Interact with Kubernetes clusters.
+* [xk6-kubernetes](https://github.com/grafana/xk6-kubernetes) ⭐ 82 | 🐛 15 | 🌐 Go | 📅 2026-11-28 - Interact with Kubernetes clusters.
 * [xk6-client-tracing](https://github.com/grafana/xk6-client-tracing) ⭐ 62 | 🐛 8 | 🌐 Go | 📅 2026-11-16 - Client for load testing distributed tracing backends.
 * [xk6-loki](https://github.com/grafana/xk6-loki) ⭐ 56 | 🐛 22 | 🌐 Go | 📅 2026-11-24 - Client for load testing Loki.
 * [xk6-output-timescaledb](https://github.com/grafana/xk6-output-timescaledb) ⚠️ Archived - Export k6 results to TimescaleDB.
@@ -188,8 +188,8 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 * [xk6-faker](https://github.com/szkiba/xk6-faker) ⭐ 118 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-14 - Generate random fake data.
 * [xk6-mqtt](https://github.com/pmalhaire/xk6-mqtt) ⭐ 59 | 🐛 0 | 🌐 Go | 📅 2026-09-12 - MQTT extension.
 * [xk6-sse](https://github.com/phymbert/xk6-sse) ⭐ 56 | 🐛 15 | 🌐 Go | 📅 2026-11-14 - A k6 extension for Server-Sent Events (SSE).
-* [xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) ⚠️ Archived - Browser automation and end-to-end web testing using Playwright.
 * [xk6-prometheus](https://github.com/szkiba/xk6-prometheus) ⭐ 54 | 🐛 8 | 🌐 Go | 📅 2026-03-01 - Prometheus HTTP exporter for k6.
+* [xk6-playwright](https://github.com/nicholasvuono/xk6-playwright) ⚠️ Archived - Browser automation and end-to-end web testing using Playwright.
 * [xk6-g0](https://github.com/szkiba/xk6-g0) ⭐ 47 | 🐛 8 | 🌐 Go | 📅 2026-03-01 - Write k6 tests in golang.
 * [xk6-file](https://github.com/avitalique/xk6-file) ⭐ 37 | 🐛 1 | 🌐 Go | 📅 2026-09-29 - Write files.
 * [xk6-output-statsd](https://github.com/LeonAdato/xk6-output-statsd) ⭐ 36 | 🐛 7 | 🌐 Go | 📅 2026-11-18 - Enables real-time output of test metrics to a StatsD service.
@@ -197,12 +197,12 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) f
 * [xk6-dotenv](https://github.com/szkiba/xk6-dotenv) ⭐ 33 | 🐛 4 | 🌐 Go | 📅 2026-03-02 - Load env vars from a .env file.
 * [xk6-cable](https://github.com/anycable/xk6-cable) ⭐ 31 | 🐛 0 | 🌐 Go | 📅 2024-06-24 - Test Action Cable and AnyCable functionality.
 * [xk6-top](https://github.com/szkiba/xk6-top) ⭐ 31 | 🐛 10 | 🌐 Go | 📅 2026-03-09 - Updating the current k6 metrics summaries on the terminal during the test run.
-* [xk6-kv](https://github.com/oleiade/xk6-kv) ⭐ 27 | 🐛 2 | 🌐 Go | 📅 2026-11-26 - Share key-value data between VUs.
+* [xk6-kv](https://github.com/oleiade/xk6-kv) ⭐ 27 | 🐛 2 | 🌐 Go | 📅 2026-11-27 - Share key-value data between VUs.
 * [xk6-output-elasticsearch](https://github.com/elastic/xk6-output-elasticsearch) ⭐ 26 | 🐛 18 | 🌐 Go | 📅 2026-11-18 - Export results to Elasticsearch 8.x.
 * [xk6-tcp](https://github.com/NAlexandrov/xk6-tcp) ⭐ 20 | 🐛 1 | 🌐 Go | 📅 2025-11-27 - Send data to TCP port.
 * [xk6-coap](https://github.com/golioth/xk6-coap) ⭐ 17 | 🐛 6 | 🌐 Go | 📅 2024-06-10 - Interact with Constrained Application Protocol endpoints.
 * [xk6-prompt](https://github.com/Juandavi1/xk6-prompt) ⭐ 17 | 🐛 0 | 🌐 Go | 📅 2024-06-10 - Support for input arguments via UI.
-* [xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) ⭐ 16 | 🐛 3 | 🌐 Go | 📅 2026-11-26 - Export results to AWS Timestream.
+* [xk6-output-timestream](https://github.com/leonyork/xk6-output-timestream) ⭐ 16 | 🐛 3 | 🌐 Go | 📅 2026-11-28 - Export results to AWS Timestream.
 * [xk6-nats](https://github.com/ydarias/xk6-nats) ⭐ 15 | 🐛 5 | 🌐 Go | 📅 2024-06-10 - Provides NATS support for k6 tests.
 * [xk6-output-prometheus-pushgateway](https://github.com/martymarron/xk6-output-prometheus-pushgateway) ⭐ 15 | 🐛 5 | 🌐 Go | 📅 2024-07-29 - Export results to Prometheus pushgateway.
 * [xk6-mock](https://github.com/szkiba/xk6-mock) ⚠️ Archived - Mock HTTP(S) servers.
@@ -225,4 +225,4 @@ Want to help in making this list better? Yay, that's awesome! Before you get sta
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
