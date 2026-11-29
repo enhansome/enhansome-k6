@@ -397,11 +397,11 @@
             "id": 133134007,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:13:22Z",
-            "open_issues": 5921,
+            "last_commit": "2026-11-29T16:54:25Z",
+            "open_issues": 5916,
             "owner": "OpenAPITools",
             "repo": "openapi-generator",
-            "stars": 26879,
+            "stars": 26884,
             "topics": [
               "api",
               "api-client",
@@ -1673,7 +1673,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:37:54.497Z",
+    "last_updated": "2026-11-29T20:59:31.758Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools, content and projects using k6",
